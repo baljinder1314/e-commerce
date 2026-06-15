@@ -1,0 +1,9 @@
+- [x] Gather required route/controller/model behavior for Orders
+- [ ] Fix/complete placeOrder implementation (stock validation, price snapshot, save order)
+- [ ] Implement my-orders (GET /api/orders/my-orders) paginated for own user
+- [ ] Implement single order (GET /api/orders/:id) own-only; admin sees all
+- [ ] Implement admin status update (PUT /api/orders/:id/status) with valid transition
+- [ ] Implement admin all orders (GET /api/orders/admin/all) filter by status + pagination
+- [x] Update app/order routing to expose the required endpoints under /api/orders
+- [x] Ensure exports and imports are correct
+- [ ] Run lint/tests (npm run lint)
